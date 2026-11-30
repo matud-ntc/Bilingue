@@ -25,8 +25,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ADDON_DIR = os.path.join(ROOT, "Bilingue")
 CACHE = os.path.join(ROOT, ".cache")
 DEFAULT_BUILD = "1.60.1.70862"
-DEFAULT_QUESTIEDB = os.path.expanduser(
-    "~/Games/battlenet/drive_c/Program Files (x86)/World of Warcraft/_forever_/Interface/AddOns/QuestieDB")
+# The installed QuestieDB is "baked" (data in its TOC metadata): read a "source" checkout of the same version.
+DEFAULT_QUESTIEDB = os.environ.get("QUESTIEDB_SRC", os.path.expanduser("~/dev/QuestieDB-src"))
 ES = "esMX"
 
 csv.field_size_limit(sys.maxsize)
