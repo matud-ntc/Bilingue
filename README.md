@@ -44,7 +44,7 @@ Los nombres salen de las tablas del cliente de Forever ([wago.tools](https://wag
 python3 scripts/build_data.py --build <versión>
 ```
 
-La versión está en `World of Warcraft/.build.info`, en la línea de `wowf`. Necesita `lua5.4` y QuestieDB instalado (o `--questiedb <ruta>`).
+La versión está en `World of Warcraft/.build.info`, en la línea de `wowf`. Necesita `lua5.4` y una copia "source" de QuestieDB de la misma versión que el Questie instalado (desde QuestieDB 1.1 el addon instalado guarda los datos en el TOC y no se pueden leer): por defecto `~/dev/QuestieDB-src`, o `--questiedb <ruta>`.
 
 Para publicar una versión: subir `## Version:` en `Bilingue/Bilingue.toc`, después `git tag vX.Y.Z && git push --tags`. GitHub Actions arma el zip y crea la release.
 

@@ -2,7 +2,7 @@
 ## Title: Bilingüe
 ## Notes: Muestra cómo se llaman las cosas en el otro idioma (inglés ↔ español): items, hechizos, talentos, NPCs, misiones y zonas.
 ## Author: Matias
-## Version: 0.1.0
+## Version: 0.2.0
 ## SavedVariables: BilingueDB
 ## IconTexture: Interface\Icons\INV_Misc_Book_09
 

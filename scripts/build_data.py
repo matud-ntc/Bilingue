@@ -24,7 +24,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ADDON_DIR = os.path.join(ROOT, "Bilingue")
 CACHE = os.path.join(ROOT, ".cache")
-DEFAULT_BUILD = "1.60.1.70862"
+DEFAULT_BUILD = "1.60.1.71139"
 # The installed QuestieDB is "baked" (data in its TOC metadata): read a "source" checkout of the same version.
 DEFAULT_QUESTIEDB = os.environ.get("QUESTIEDB_SRC", os.path.expanduser("~/dev/QuestieDB-src"))
 ES = "esMX"
